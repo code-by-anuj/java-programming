@@ -1,27 +1,14 @@
-import java.util.*;
-
 public class PersonalInformation {
-	public static void main(String[] args) {
+    public static void main(String[] args) {
 
-		Scanner sc = new Scanner(System.in);
+        String name = "Anuj Jadhav";
+        int age = 21;
+        String city = "Nashik";
+        String education = "B.Tech";
 
-		System.out.print("Enter name: ");
-		String name = sc.nextLine();
-
-		System.out.print("Enter age: ");
-		int age = sc.nextInt();
-
-		System.out.print("Enter marks: ");
-		double marks = sc.nextDouble();
-
-		System.out.print("Enter grade: ");
-		char grade = sc.next().charAt(0);
-
-		System.out.println("Name: " + name);
-		System.out.println("Age: " + age);
-		System.out.println("Marks: " + marks);
-		System.out.println("Grade: " + grade);
-
-		sc.close();
-	}
+        System.out.println("Name: " + name);
+        System.out.println("Age: " + age);
+        System.out.println("City: " + city);
+        System.out.println("Education: " + education);
+    }
 }
