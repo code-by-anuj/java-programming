@@ -1,8 +1,13 @@
+import java.util.Scanner;
+
 public class VotingEligibility {
 
     public static void main(String[] args) {
 
-        int age = 54;
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter age: ");
+        int age = sc.nextInt();
 
         if (age >= 18) {
             System.out.println("Eligible for Voting");
@@ -11,5 +16,7 @@ public class VotingEligibility {
         } else {
             System.out.println("Not Eligible for Voting");
         }
+
+        sc.close();
     }
 }
