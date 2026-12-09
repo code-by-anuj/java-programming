@@ -1,6 +1,7 @@
 import java.util.Scanner;
 
 public class TernaryMaximum {
+
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -13,7 +14,7 @@ public class TernaryMaximum {
 
         int max = (a > b) ? a : b;
 
-        System.out.println("Maximum = " + max);
+        System.out.println("Maximum: " + max);
 
         sc.close();
     }
