@@ -1,8 +1,14 @@
+import java.util.Scanner;
+
 public class DigitCount {
 
     public static void main(String[] args) {
 
-        int n = 534254;
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int n = sc.nextInt();
+
         int count = 0;
 
         if (n == 0) {
@@ -15,5 +21,7 @@ public class DigitCount {
         }
 
         System.out.println("Count: " + count);
+
+        sc.close();
     }
 }
