@@ -1,6 +1,7 @@
-import java.util.*;
+import java.util.Scanner;
 
 public class CircleArea {
+
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -8,10 +9,14 @@ public class CircleArea {
         System.out.print("Enter radius: ");
         double r = sc.nextDouble();
 
-        double pi = 3.14;
-        double area = pi * r * r;
+        if (r < 0) {
+            System.out.println("Invalid Radius");
+        } else {
+            double pi = 3.14;
+            double area = pi * r * r;
 
-        System.out.println("Area = " + area);
+            System.out.println("Area: " + area);
+        }
 
         sc.close();
     }
