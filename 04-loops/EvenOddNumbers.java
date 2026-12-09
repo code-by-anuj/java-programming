@@ -1,8 +1,13 @@
+import java.util.Scanner;
+
 public class EvenOddNumbers {
 
     public static void main(String[] args) {
 
-        int n = 10;
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int n = sc.nextInt();
 
         System.out.print("Even Numbers: ");
 
@@ -19,5 +24,7 @@ public class EvenOddNumbers {
                 System.out.print(i + " ");
             }
         }
+
+        sc.close();
     }
 }
