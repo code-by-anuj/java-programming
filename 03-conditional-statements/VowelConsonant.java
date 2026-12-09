@@ -1,8 +1,13 @@
+import java.util.Scanner;
+
 public class VowelConsonant {
 
     public static void main(String[] args) {
 
-        char ag = 'a';
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a character: ");
+        char ag = sc.next().charAt(0);
 
         if (ag == 'a' || ag == 'A' ||
             ag == 'e' || ag == 'E' ||
@@ -20,5 +25,7 @@ public class VowelConsonant {
         } else {
             System.out.println("Invalid Character");
         }
+
+        sc.close();
     }
 }
