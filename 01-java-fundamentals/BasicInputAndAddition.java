@@ -1,6 +1,7 @@
-import java.util.*;
+import java.util.Scanner;
 
 public class BasicInputAndAddition {
+
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -13,7 +14,7 @@ public class BasicInputAndAddition {
 
         int sum = a + b;
 
-        System.out.println("Sum = " + sum);
+        System.out.println("Sum: " + sum);
 
         sc.close();
     }
