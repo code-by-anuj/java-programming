@@ -1,9 +1,15 @@
+import java.util.Scanner;
+
 public class ReverseNumber {
 
     public static void main(String[] args) {
 
-        int n = 8456;
-        int reverse = 0;
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int n = sc.nextInt();
+
+        long reverse = 0;
 
         while (n != 0) {
             int digit = n % 10;
@@ -13,5 +19,7 @@ public class ReverseNumber {
         }
 
         System.out.println("Reversed Number: " + reverse);
+
+        sc.close();
     }
 }
