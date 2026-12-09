@@ -1,8 +1,13 @@
+import java.util.Scanner;
+
 public class GradeCalculator {
 
     public static void main(String[] args) {
 
-        int marks = 85;
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter marks: ");
+        int marks = sc.nextInt();
 
         if (marks < 0 || marks > 100) {
             System.out.println("Invalid Marks");
@@ -19,5 +24,7 @@ public class GradeCalculator {
         } else {
             System.out.println("Fail");
         }
+
+        sc.close();
     }
 }
