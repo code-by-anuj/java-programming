@@ -1,0 +1,38 @@
+import java.util.Scanner;
+
+public class SecondSmallestElement {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter array size: ");
+        int n = sc.nextInt();
+        if (n <= 0) {
+            System.out.println("Invalid array size");
+            sc.close();
+            return;
+        }
+        int[] arr = new int[n];
+        System.out.println("Enter elements:");
+        for (int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+        }
+        int min = arr[0];
+        int second = arr[0];
+        for (int i = 1; i < n; i++) {
+            if (arr[i] < min) {
+                second = min;
+                min = arr[i];
+            } else if (arr[i] > min && (second == min || arr[i] < second)) {
+                second = arr[i];
+            }
+        }
+        if (min == second) {
+            System.out.println("No second smallest element");
+        } else {
+            System.out.println("Second smallest: " + second);
+        }
+
+        sc.close();
+    }
+}
