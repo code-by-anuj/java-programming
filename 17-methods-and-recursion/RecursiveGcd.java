@@ -8,8 +8,8 @@ public class RecursiveGcd {
 
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        long a = Math.abs(sc.nextLong());
-        long b = Math.abs(sc.nextLong());
+        long a = Math.abs((long) sc.nextInt());
+        long b = Math.abs((long) sc.nextInt());
         System.out.println("GCD: " + gcd(a, b));
         sc.close();
     }
